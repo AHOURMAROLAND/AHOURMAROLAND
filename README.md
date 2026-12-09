@@ -4,7 +4,7 @@
 
 # Hi, I'm AHOURMA Magnouléléng (Roland) 👋
 
-<a href="https://github.com/AHOURMAROLAND"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%40+OrTouche+Groupe;Software+Engineering+Intern+%40+Kalamar;Building+Lokalis+%E2%80%94+civic+reporting+platform;Django+%7C+FastAPI+%7C+React+%7C+Flutter;Learning+Rust+%F0%9F%A6%80;Mobile+Money+integrations+for+West+Africa" alt="Typing SVG"/></a>
+<a href="https://github.com/AHOURMAROLAND"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%40+OrTouche+Groupe;Former+Software+Engineering+Intern+%40+Kalamar;Building+Lokalis+%E2%80%94+civic+reporting+platform;Django+%7C+FastAPI+%7C+React+%7C+Flutter;Learning+Rust+%F0%9F%A6%80;Mobile+Money+integrations+for+West+Africa" alt="Typing SVG"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=AHOURMAROLAND&color=00c6ff&style=flat-square&label=Profile+views" alt="profile views"/>
 
@@ -17,7 +17,7 @@
 ## 🚀 About Me
 
 - 🎓 3rd year student in **GLSI** (Génie Logiciel et Systèmes d'Information) at **IAI-TOGO**
-- 💼 Full-Stack Developer at **[OrTouche Groupe](https://ortouche-groupe.com/)** · Software engineering intern at **[Kalamar](https://kalamar.tg/)** (Lokalis)
+- 💼 Full-Stack Developer at **[OrTouche Groupe](https://ortouche-groupe.com/)** · Former software engineering intern at **[Kalamar](https://kalamar.tg/)** (Lokalis, Jun – Aug 2026)
 - 🦀 Currently learning **Rust**
 - 💻 Passionate about building **full-stack, real-world solutions** for West African markets
 - 🛠️ Comfortable across the stack: **Django/DRF, FastAPI, React, React Native, Flutter**
@@ -107,7 +107,7 @@
 <td>
 
 ### Software Engineering Intern @ **[Kalamar](https://kalamar.tg/)** — *Lokalis*
-`2026` · Django 5.2 · DRF · SimpleJWT · PostgreSQL · Redis · Docker · Nginx · TailwindCSS / HTMX
+`Jun – Aug 2026 (2 months)` · Django 5.2 · DRF · SimpleJWT · PostgreSQL · Redis · Docker · Nginx · TailwindCSS / HTMX
 Civic platform where citizens report geolocated urban incidents (water, electricity, roads, sanitation) in Togo.
 - Modeled the system in **UML** (use cases, sequence & activity diagrams) for 5 actors: visitor, citizen, neighborhood moderator, mayor, admin
 - Built the REST API with **JWT auth** (15 min access / 7 day refresh) consumed by the Flutter mobile app, plus role-based web interfaces
