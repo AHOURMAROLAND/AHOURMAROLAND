@@ -144,24 +144,34 @@ School ERP: student records, PDF report cards, attendance, automated parent comm
 
 <div align="center">
 
-### 🚀 *Let's build something extraordinary together.*
+## 📊 GitHub Stats
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=AHOURMAROLAND&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats"/>
+<img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details and contribution activity"/>
 
-<img src="https://streak-stats.demolab.com/?user=AHOURMAROLAND&theme=radical&hide_border=true" alt="GitHub streak"/>
+<img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/main/profile-summary-card-output/tokyonight/3-stats.svg" height="180" alt="GitHub stats"/>
+<img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="180" alt="Top languages by commit"/>
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AHOURMAROLAND&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
+<img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="180" alt="Repos per language"/>
+<img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/main/profile-summary-card-output/tokyonight/4-productive-time.svg" height="180" alt="Productive time"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AHOURMAROLAND&theme=react-dark&hide_border=true" alt="Activity Graph"/>
+<img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/main/assets/streak.svg" alt="GitHub streak"/>
 
-<img src="https://github-profile-trophy-winning.vercel.app/?username=AHOURMAROLAND&theme=discord&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies"/>
+## 🏆 Trophies
 
-</div>
+<img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/main/assets/trophies.svg" alt="Trophies"/>
 
-<br/>
+## 🧊 3D Contributions
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
+
+## 🐍 Contribution Snake
+
 <img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00C6FF&center=true&vCenter=true&width=600&lines=Let's+build+something+extraordinary+together+%F0%9F%9A%80;Open+to+internships+%26+freelance+projects;Thanks+for+visiting+%F0%9F%91%8B" alt="Typing footer"/>
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
