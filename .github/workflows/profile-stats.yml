@@ -1,0 +1,62 @@
+name: Generate profile stats
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  contrib-3d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # Keep a local copy of trophies and streak: if those public services go down,
+      # the README keeps showing the last good version instead of a broken image.
+      - name: Cache trophies and streak
+        run: |
+          mkdir -p assets
+          fetch() {
+            if curl -fsSL --max-time 60 "$1" -o /tmp/card.svg && grep -q "<svg" /tmp/card.svg; then
+              mv /tmp/card.svg "assets/$2"
+            else
+              echo "::warning::$2 not refreshed (service unavailable)"
+            fi
+          }
+          fetch "https://github-trophies.vercel.app/?username=${{ github.repository_owner }}&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" trophies.svg
+          fetch "https://streak-stats.demolab.com/?user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&background=0D1117" streak.svg
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-3d-contrib assets
+          git commit -m "chore: refresh 3D contributions, trophies and streak" || exit 0
+          git pull --rebase
+          git push
+
+  summary-cards:
+    needs: contrib-3d
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate stats, languages and activity cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          UTC_OFFSET: 0
