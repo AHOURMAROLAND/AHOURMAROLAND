@@ -12,7 +12,8 @@
 
 ## 🚀 About Me
 
-- 🎓 3 td year student in **GLSI** (Génie Logiciel et Systèmes d'Information) at **IAI-TOGO**
+- 🎓 3rd year student in **GLSI** (Génie Logiciel et Systèmes d'Information) at **IAI-TOGO**
+- 💼 Software engineering intern at **Kalamar**, building **Lokalis**, a civic incident-reporting platform
 - 💻 Passionate about building **full-stack, real-world solutions** for West African markets
 - 🛠️ Comfortable across the stack: **Django/DRF, FastAPI, React, React Native, Flutter**
 - 📚 Currently sharpening my AI skills through the **Anthropic Academy**
@@ -78,23 +79,55 @@
 
 ---
 
-## 🛠️ Personal Projects
+## 💼 Experience
 
-### 🎥 [Stream Tazo Live](https://stream-tazo-live.vercel.app)
-`May 2026` · React · Live Streaming
-Full-stack live football streaming platform with real-time stream aggregation and a modern, responsive interface.
+### 🏙️ Lokalis — Software Engineering Intern @ **Kalamar**
+`2026` · Django 5.2 · DRF · SimpleJWT · PostgreSQL · Redis · Docker · Nginx · TailwindCSS / HTMX
+Civic platform where citizens report geolocated urban incidents (water, electricity, roads, sanitation) in Togo.
+- Built the REST API (JWT auth) consumed by the mobile app, plus a web dashboard for town halls to track and resolve alerts
+- Designed participatory moderation by neighborhood and a points system to reward active citizens
+- Modeled Togo's administrative map (regions → communes → neighborhoods) with a seeding command
+- Containerized the full stack (Gunicorn, PostgreSQL, Redis, Nginx) for one-command deployment; unit tests + Postman collection
+
+---
+
+## 🛠️ Featured Projects
+
+### 🏠 BlueHouse — Housing Rental Platform (Togo)
+`Nov 2026 – Present` · Django/DRF · Channels · Celery · Flutter · Next.js · PostGIS · GitHub Actions
+Verified (KYC) listings with in-app photos, virtual tours, paid visits confirmed by QR code and Mobile Money payments (TMoney, Moov). Mobile app, public website and admin dashboard. [APK releases](https://github.com/AHOURMAROLAND/BLUEHOUSE-APK)
+
+### 🎓 BFamily — Alumni Social Network
+`Oct – Nov 2026` · Django 5.2 · DRF · React 19 · PostgreSQL · Redis · PWA
+Social network for current and former students of a school complex: class history, career paths, articles, real-time messaging. Secure auth (JWT in memory + HttpOnly refresh cookie, rotation, Argon2).
+
+### ⚽ DLS Hub 27 — Tournament App
+`Dec 2026` · Flutter · FastAPI · Neon Postgres · Vercel
+Dream League Soccer tournaments with scores fetched automatically from the official tracker, verifiable draws (SHA-256 seed), knockout / group / league formats, live commentary and refereeing.
+
+### 📊 OrTouche CRM
+`Aug – Nov 2026` · Django · TypeScript/React · Docker
+CRM for prospecting, pipeline (Kanban), quotes & invoices with PDF generation, automated emails and role-based dashboards.
+
+### 💰 Kotizo — Collaborative Contributions Platform
+`Mar – Apr 2026` · Django REST · PostgreSQL · Redis · React Native (Expo)
+Group contribution (tontine-style) platform for Africa with Mobile Money integration.
+
+### 🏫 GESTo — School Management ERP
+`Mar – Aug 2026` · Django · Django-Q · WhatsApp & email bots · [Source code](https://github.com/AHOURMAROLAND/GESTo-)
+School ERP: student records, PDF report cards, attendance, automated parent communication. 108 automated tests.
+
+### 📺 Tazo Live TV
+`Aug – Nov 2026` · React · Vite · TailwindCSS · HLS
+Live football scores and HD multiplex streaming (up to 4 matches at once) with real-time notifications. [Live](https://stream-tazo-live.vercel.app)
 
 ### 💬 [MARA — Anonymous Messaging](https://mara-univ.vercel.app)
 `May 2026` · Django · React · WebSocket
 Anonymous messaging application with real-time chat and automatic AI-powered moderation.
 
-### 🏫 GESTO — School Management System
-`Jan – Feb 2026` · Django · PostgreSQL · [Source code](https://github.com/AHOURMAROLAND)
-Full school management system: student records, PDF report cards, attendance tracking, and communication tools.
-
-### ⚽ DLS Hub — Tournament Platform
-`Apr 2026` · FastAPI · React (PWA)
-Dream League Soccer tournament management platform with real-time scoring and standings.
+### 🛒 Boutika — WhatsApp Commerce SaaS
+`Aug 2026` · Django REST · React · WhatsApp bot · Docker · SonarCloud
+Multi-tenant SaaS to run a shop through a WhatsApp bot: catalog, cart, payment, tracked delivery, merchant dashboard.
 
 ---
 
@@ -102,7 +135,7 @@ Dream League Soccer tournament management platform with real-time scoring and st
 
 | Institution | Program | Period |
 |---|---|---|
-| **IAI-TOGO** | Licence GLSI (Génie Logiciel et Systèmes d'Information) — Level 2 | 2024 – Present |
+| **IAI-TOGO** | Licence GLSI (Génie Logiciel et Systèmes d'Information) — Level 3 | 2024 – Present |
 | **Lycée Kpangalam** | Baccalauréat Série D | 2022 – 2024 |
 
 ## 📜 Certifications
