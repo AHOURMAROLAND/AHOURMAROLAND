@@ -1,8 +1,12 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=180&section=header&text=AHOURMA%20Roland&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20GLSI%20Student%20@%20IAI-TOGO&descAlignY=58&descSize=18" width="100%" alt="header"/>
+
 <div align="center">
 
 # Hi, I'm AHOURMA Magnouléléng (Roland) 👋
 
-### Software Engineering Student (GLSI) at IAI-TOGO | Full-Stack Developer
+<a href="https://github.com/AHOURMAROLAND"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Intern+%40+Kalamar;Building+Lokalis+%E2%80%94+civic+reporting+platform;Django+%7C+FastAPI+%7C+React+%7C+Flutter;Mobile+Money+integrations+for+West+Africa" alt="Typing SVG"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=AHOURMAROLAND&color=00c6ff&style=flat-square&label=Profile+views" alt="profile views"/>
 
 </div>
 
@@ -117,18 +121,6 @@ Group contribution (tontine-style) platform for Africa with Mobile Money integra
 `Mar – Aug 2026` · Django · Django-Q · WhatsApp & email bots · [Source code](https://github.com/AHOURMAROLAND/GESTo-)
 School ERP: student records, PDF report cards, attendance, automated parent communication. 108 automated tests.
 
-### 📺 Tazo Live TV
-`Aug – Nov 2026` · React · Vite · TailwindCSS · HLS
-Live football scores and HD multiplex streaming (up to 4 matches at once) with real-time notifications. [Live](https://stream-tazo-live.vercel.app)
-
-### 💬 [MARA — Anonymous Messaging](https://mara-univ.vercel.app)
-`May 2026` · Django · React · WebSocket
-Anonymous messaging application with real-time chat and automatic AI-powered moderation.
-
-### 🛒 Boutika — WhatsApp Commerce SaaS
-`Aug 2026` · Django REST · React · WhatsApp bot · Docker · SonarCloud
-Multi-tenant SaaS to run a shop through a WhatsApp bot: catalog, cart, payment, tracked delivery, merchant dashboard.
-
 ---
 
 ## 🎓 Education
@@ -160,7 +152,7 @@ Multi-tenant SaaS to run a shop through a WhatsApp bot: catalog, cart, payment, 
 
 <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AHOURMAROLAND&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AHOURMAROLAND&theme=redical&hide_border=true" alt="Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AHOURMAROLAND&theme=react-dark&hide_border=true" alt="Activity Graph"/>
 
 <img src="https://github-profile-trophy-winning.vercel.app/?username=AHOURMAROLAND&theme=discord&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies"/>
 
@@ -171,3 +163,5 @@ Multi-tenant SaaS to run a shop through a WhatsApp bot: catalog, cart, payment, 
 <div align="center">
 <img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
