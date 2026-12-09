@@ -17,7 +17,7 @@
 ## 🚀 About Me
 
 - 🎓 3rd year student in **GLSI** (Génie Logiciel et Systèmes d'Information) at **IAI-TOGO**
-- 💼 Full-Stack Developer at **[OrTouche Groupe](https://ortouche-groupe.com/)** · Software engineering intern at **Kalamar** (Lokalis)
+- 💼 Full-Stack Developer at **[OrTouche Groupe](https://ortouche-groupe.com/)** · Software engineering intern at **[Kalamar](https://kalamar.tg/)** (Lokalis)
 - 🦀 Currently learning **Rust**
 - 💻 Passionate about building **full-stack, real-world solutions** for West African markets
 - 🛠️ Comfortable across the stack: **Django/DRF, FastAPI, React, React Native, Flutter**
@@ -106,7 +106,7 @@
 <td width="90" align="center">🏙️</td>
 <td>
 
-### Software Engineering Intern @ **Kalamar** — *Lokalis*
+### Software Engineering Intern @ **[Kalamar](https://kalamar.tg/)** — *Lokalis*
 `2026` · Django 5.2 · DRF · SimpleJWT · PostgreSQL · Redis · Docker · Nginx · TailwindCSS / HTMX
 Civic platform where citizens report geolocated urban incidents (water, electricity, roads, sanitation) in Togo.
 - Modeled the system in **UML** (use cases, sequence & activity diagrams) for 5 actors: visitor, citizen, neighborhood moderator, mayor, admin
