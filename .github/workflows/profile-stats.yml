@@ -52,6 +52,10 @@ jobs:
     needs: contrib-3d
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
       - name: Generate stats, languages and activity cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
