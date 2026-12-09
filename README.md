@@ -4,7 +4,7 @@
 
 # Hi, I'm AHOURMA Magnouléléng (Roland) 👋
 
-<a href="https://github.com/AHOURMAROLAND"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Intern+%40+Kalamar;Building+Lokalis+%E2%80%94+civic+reporting+platform;Django+%7C+FastAPI+%7C+React+%7C+Flutter;Mobile+Money+integrations+for+West+Africa" alt="Typing SVG"/></a>
+<a href="https://github.com/AHOURMAROLAND"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%40+OrTouche+Groupe;Software+Engineering+Intern+%40+Kalamar;Building+Lokalis+%E2%80%94+civic+reporting+platform;Django+%7C+FastAPI+%7C+React+%7C+Flutter;Learning+Rust+%F0%9F%A6%80;Mobile+Money+integrations+for+West+Africa" alt="Typing SVG"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=AHOURMAROLAND&color=00c6ff&style=flat-square&label=Profile+views" alt="profile views"/>
 
@@ -17,7 +17,8 @@
 ## 🚀 About Me
 
 - 🎓 3rd year student in **GLSI** (Génie Logiciel et Systèmes d'Information) at **IAI-TOGO**
-- 💼 Software engineering intern at **Kalamar**, building **Lokalis**, a civic incident-reporting platform
+- 💼 Full-Stack Developer at **[OrTouche Groupe](https://ortouche-groupe.com/)** · Software engineering intern at **Kalamar** (Lokalis)
+- 🦀 Currently learning **Rust**
 - 💻 Passionate about building **full-stack, real-world solutions** for West African markets
 - 🛠️ Comfortable across the stack: **Django/DRF, FastAPI, React, React Native, Flutter**
 - 📚 Currently sharpening my AI skills through the **Anthropic Academy**
@@ -54,6 +55,7 @@
 <img src="https://img.shields.io/badge/Django_REST-ff1709?style=for-the-badge&logo=django&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white"/>
+<img src="https://img.shields.io/badge/Rust_(learning)-000000?style=for-the-badge&logo=rust&logoColor=white"/>
 </p>
 
 **Frontend & Mobile**
@@ -68,6 +70,8 @@
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
@@ -85,13 +89,35 @@
 
 ## 💼 Experience
 
-### 🏙️ Lokalis — Software Engineering Intern @ **Kalamar**
+<table>
+<tr>
+<td width="90" align="center"><a href="https://ortouche-groupe.com/"><img src="https://raw.githubusercontent.com/AHOURMAROLAND/AHOURMAROLAND/main/assets/ortouche-logo.jpg" width="80" alt="OrTouche Groupe logo"/></a></td>
+<td>
+
+### Full-Stack Developer @ [**OrTouche Groupe**](https://ortouche-groupe.com/)
+`2026 – Present` · Lomé, Togo · Pan-African communication, branding & AI agency
+- Built **OrTouche CRM**, the agency's internal platform: prospect pipeline (Kanban), quotes, invoices & receipts as PDF, automated emails
+- Role-based dashboards (sales, accounting, management) and full user-activity audit trail
+- Django REST API + TypeScript/React front-end, containerized with Docker
+
+</td>
+</tr>
+<tr>
+<td width="90" align="center">🏙️</td>
+<td>
+
+### Software Engineering Intern @ **Kalamar** — *Lokalis*
 `2026` · Django 5.2 · DRF · SimpleJWT · PostgreSQL · Redis · Docker · Nginx · TailwindCSS / HTMX
 Civic platform where citizens report geolocated urban incidents (water, electricity, roads, sanitation) in Togo.
-- Built the REST API (JWT auth) consumed by the mobile app, plus a web dashboard for town halls to track and resolve alerts
-- Designed participatory moderation by neighborhood and a points system to reward active citizens
+- Modeled the system in **UML** (use cases, sequence & activity diagrams) for 5 actors: visitor, citizen, neighborhood moderator, mayor, admin
+- Built the REST API with **JWT auth** (15 min access / 7 day refresh) consumed by the Flutter mobile app, plus role-based web interfaces
+- Participatory moderation by neighborhood, town-hall dashboard (KPIs, alert map), points system for active citizens, FCM push notifications
 - Modeled Togo's administrative map (regions → communes → neighborhoods) with a seeding command
-- Containerized the full stack (Gunicorn, PostgreSQL, Redis, Nginx) for one-command deployment; unit tests + Postman collection
+- One-command deployment with Docker (Gunicorn, PostgreSQL, Redis, Nginx); unit tests + 8-folder Postman collection
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -99,27 +125,52 @@ Civic platform where citizens report geolocated urban incidents (water, electric
 
 ### 🏠 BlueHouse — Housing Rental Platform (Togo)
 `Nov 2026 – Present` · Django/DRF · Channels · Celery · Flutter · Next.js · PostGIS · GitHub Actions
-Verified (KYC) listings with in-app photos, virtual tours, paid visits confirmed by QR code and Mobile Money payments (TMoney, Moov). Mobile app, public website and admin dashboard. [APK releases](https://github.com/AHOURMAROLAND/BLUEHOUSE-APK)
+Verified (KYC) listings with in-app photos, virtual tours, paid visits confirmed by QR code and Mobile Money payments (TMoney, Moov).
+> **🏅 Key achievements**
+> - 4 apps in one monorepo: REST API, Flutter mobile app, Next.js public site, Next.js admin dashboard
+> - Production stack: Railway, Neon (PostgreSQL + PostGIS), S3-compatible storage, Vercel; APK published by CI ([releases](https://github.com/AHOURMAROLAND/BLUEHOUSE-APK))
+> - Plan of 13 milestones / 95 steps with progress tracked automatically from commit messages by a GitHub Actions workflow
+> - 228 commits in under 3 weeks
 
 ### 🎓 BFamily — Alumni Social Network
-`Oct – Nov 2026` · Django 5.2 · DRF · React 19 · PostgreSQL · Redis · PWA
-Social network for current and former students of a school complex: class history, career paths, articles, real-time messaging. Secure auth (JWT in memory + HttpOnly refresh cookie, rotation, Argon2).
+`Oct – Nov 2026` · Django 5.2 · DRF · Channels · Celery · React 19 · PostgreSQL 16 · Redis 7 · PWA / Capacitor
+Social network for current and former students of a school complex: class history, career paths, articles, real-time messaging.
+> **🏅 Key achievements**
+> - Hardened auth: JWT access token in memory, HttpOnly/SameSite refresh cookie with rotation & blacklist, Argon2, 4-device session limit
+> - Real-time chat over WebSocket with offline queue (48 h auto-resend) and Open Graph link previews
+> - Child-safety guardrails (alerts on adult → minor invitation patterns), one-click moderation, weekly admin report via Celery Beat
+> - CI/CD: protected `main`, PRs gated by Ruff + migrations + Pytest; deployed on Railway, Vercel, Cloudflare R2 — **535 commits**
 
 ### ⚽ DLS Hub 27 — Tournament App
 `Dec 2026` · Flutter · FastAPI · Neon Postgres · Vercel
-Dream League Soccer tournaments with scores fetched automatically from the official tracker, verifiable draws (SHA-256 seed), knockout / group / league formats, live commentary and refereeing.
-
-### 📊 OrTouche CRM
-`Aug – Nov 2026` · Django · TypeScript/React · Docker
-CRM for prospecting, pipeline (Kanban), quotes & invoices with PDF generation, automated emails and role-based dashboards.
+Dream League Soccer tournaments with scores fetched automatically from the official tracker.
+> **🏅 Key achievements**
+> - Fair, verifiable draws: SHA-256 hash of the seed published before the draw, seeded pots, animated draw
+> - 4 formats (knockout, two-legged, groups + playoffs, league) and 18 configurable rules
+> - Google sign-in, live commentary mode, refereeing & claims workflow, Android APK + iOS PWA
 
 ### 💰 Kotizo — Collaborative Contributions Platform
-`Mar – Apr 2026` · Django REST · PostgreSQL · Redis · React Native (Expo)
-Group contribution (tontine-style) platform for Africa with Mobile Money integration.
+`Mar – Apr 2026` · Django REST · PostgreSQL · Celery · Redis · React Native (Expo)
+Group contribution (tontine-style) platform for Africa.
+> **🏅 Key achievements**
+> - Mobile Money payments with signed webhooks, QuickPay transfers by link / QR code, full transaction audit
+> - JWT multi-device sessions, WhatsApp + email notifications, AI assistant (Gemini)
 
 ### 🏫 GESTo — School Management ERP
 `Mar – Aug 2026` · Django · Django-Q · WhatsApp & email bots · [Source code](https://github.com/AHOURMAROLAND/GESTo-)
-School ERP: student records, PDF report cards, attendance, automated parent communication. 108 automated tests.
+School ERP for primary to high school.
+> **🏅 Key achievements**
+> - 10 business modules and 8 user roles: timetables with conflict detection, grades & official PDF report cards, attendance, finance, discipline
+> - **31 automated notification bots** (WhatsApp gateways + Brevo email) running asynchronously
+> - Anti-fraud attendance lock (10 min), numbered certificates, daily backups with 7-day rotation — **108/108 tests passing**
+
+---
+
+## 📚 Currently Learning
+
+- 🦀 **Rust** — learning systems programming (ownership, borrowing, async)
+- 🎓 **IAI-TOGO, GLSI 3 — Semester 5 (2026-2027):** Oracle & SQL Server administration, database security, Big Data, decision support systems (BI), GIS, distributed programming, Java EE, mobile development
+- 🤖 **Anthropic Academy — AI** (10/16 modules)
 
 ---
 
@@ -129,10 +180,6 @@ School ERP: student records, PDF report cards, attendance, automated parent comm
 |---|---|---|
 | **IAI-TOGO** | Licence GLSI (Génie Logiciel et Systèmes d'Information) — Level 3 | 2024 – Present |
 | **Lycée Kpangalam** | Baccalauréat Série D | 2022 – 2024 |
-
-## 📜 Certifications
-
-- **Anthropic Academy — AI** *(in progress)* — 10/16 modules completed
 
 ## 🗣️ Languages
 
